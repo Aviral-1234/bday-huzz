@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1c120c"><title>An Unexpected Match at Hogwarts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=IM+Fell+English:ital@0;1&family=Nunito:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="glow" aria-hidden="true"></div><div class="embers" id="embers" aria-hidden="true"></div>
+<div class="curtain left" aria-hidden="true"></div><div class="curtain right" aria-hidden="true"></div>
+<button class="sound" id="sound" aria-label="Toggle music" title="Music on/off" hidden>♪</button>
+<main class="storybook">
+<section class="screen cover active" id="cover">
+<div class="owl" aria-hidden="true">🦉</div>
+<div class="smallcap">A letter by owl post, birthday edition</div>
+<h1>An Unexpected<br><em>Match at Hogwarts</em></h1>
+<p>A story of two souls,<br>300 kilometers apart,<br>and a little bit of magic.</p>
+<button class="seal-btn" id="open" aria-label="Unseal your letter"><span class="seal">H</span><span class="seal-text">Break the seal</span></button>
+<div class="hint">A little tale made just for you · best with sound on</div></section>
+<section class="screen chapter" id="chapter">
+<div class="chapter-top"><span id="chapterLabel">Chapter 1 of 7</span><span>✦ Hogwarts Storybook ✦</span></div>
+<div class="scene"><img id="sceneImage" src="assets/scene2.jpg" alt="Story chapter illustration"><div class="owl-fly" id="owlFly">🦉 ✉</div><div class="sparkles" id="sparkles">✧ ✦ ✧</div></div>
+<div class="story-copy"><h2 id="chapterTitle">The Boy Who Had No Time</h2><p id="chapterText"></p></div>
+<div class="meter"><span id="meter"></span></div>
+<nav><button class="quiet" id="back" disabled>← Back</button><button class="gold" id="forward">Turn the page →</button></nav>
+</section>
+<section class="screen finale" id="finale">
+<div class="final-scene"><img src="assets/scene9.jpg" alt="Birthday celebration at a magical castle"></div>
+<div class="smallcap">A special announcement from the Slytherin Samaj</div>
+<h1>Happy Birthday,<span id="herName"></span><br><em>you adorable Gryffindor!</em></h1>
+<p>Keep slaying, keep smiling, and keep being the brave, wonderful person you are. ✨</p>
+<p class="signature">With a little magic,<br><strong>The Slytherin Samaj</strong></p>
+<div class="actions"><button class="gold" id="song">♫ Play birthday jingle</button><button class="quiet" id="again">Read the story again ↺</button></div>
+<div class="confetti" id="confetti"></div>
+</section>
+</main><footer>Made with a little magic and a lot of care ✨</footer>
+<script src="script.js"></script></body></html>
